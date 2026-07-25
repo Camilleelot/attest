@@ -1,0 +1,25 @@
+# Real Imagine Canada standard IDs mapped to the SYNTHETIC policy corpus.
+# Gitignored: meaningless without data/real/standards.jsonl, which is licensed.
+#
+# Purpose: hold the policy corpus constant and swap synthetic standards for real
+# ones, to isolate whether real regulatory language breaks retrieval.
+#
+# A15 / D5 / D13 are excluded — "Not applicable" at Level 3 in this export.
+{"standard_id": "A12", "evidence": [{"doc_id": "board-governance-policy", "quote": "every director completes the annual disclosure form"}], "note": "real standard demands COI policies for board, staff AND volunteers; synthetic policy covers board only — partial evidence by construction"}
+{"standard_id": "A13", "evidence": [{"doc_id": "privacy-and-records-policy", "quote": "We keep only what we need to deliver the service"}], "note": "real evidence spec asks for a website link — document-level, not passage-level"}
+{"standard_id": "A14", "evidence": [{"doc_id": "fundraising-and-donor-relations", "quote": "Anyone may object to the way we fundraise"}], "expected_failure": "DISTRACT", "note": "standard is external-stakeholder complaints; employee-handbook has an internal complaints passage that should compete"}
+{"standard_id": "A16", "evidence": [{"doc_id": "board-governance-policy", "quote": "The Board meets at least six times per year"}]}
+{"standard_id": "A20", "evidence": [{"doc_id": "board-governance-policy", "quote": "each incoming director sits down with the Chair"}]}
+{"standard_id": "A21", "evidence": [{"doc_id": "board-governance-policy", "quote": "Minutes are circulated within fourteen days"}]}
+{"standard_id": "A25", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "no anti-harassment policy in the synthetic corpus"}
+{"standard_id": "B2", "evidence": [{"doc_id": "financial-controls-manual", "quote": "which reports to the Finance and Audit Committee rather than to management"}]}
+{"standard_id": "B5", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "synthetic corpus has spending thresholds but no board budget approval process"}
+{"standard_id": "C1", "evidence": [{"doc_id": "fundraising-and-donor-relations", "quote": "Donors may ask to be removed from any list at any time"}]}
+{"standard_id": "C2", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "nothing on selling, renting or exchanging donor lists"}
+{"standard_id": "C5", "evidence": [{"doc_id": "fundraising-and-donor-relations", "quote": "Charitable receipts are issued in accordance with CRA requirements"}]}
+{"standard_id": "D1", "evidence": [{"doc_id": "employee-handbook", "quote": "This handbook describes how we work together"}], "note": "evidence spec asks for a table of contents — document-level again"}
+{"standard_id": "D10", "evidence": [{"doc_id": "employee-handbook", "quote": "Every employee sits down with their supervisor twice a year"}]}
+{"standard_id": "E1", "evidence": [{"doc_id": "volunteer-program-guide", "quote": "We do not take on a volunteer without first writing down what the position actually is"}]}
+{"standard_id": "E3", "evidence": [{"doc_id": "volunteer-program-guide", "quote": "the requesting department completes a position outline"}], "note": "weak match: real standard is about assignments being meaningful and mission-related, synthetic policy is about documenting them"}
+{"standard_id": "E5", "evidence": [{"doc_id": "volunteer-program-guide", "quote": "Volunteer positions are tiered using the same three-tier scheme"}, {"doc_id": "personnel-screening-procedure", "quote": "Every position is assigned a tier by the People Lead"}], "expected_failure": "MULTI"}
+{"standard_id": "E6", "evidence": [{"doc_id": "volunteer-program-guide", "quote": "All volunteers attend a general orientation"}]}

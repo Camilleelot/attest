@@ -1,0 +1,38 @@
+{
+  "retriever": "bm25",
+  "timestamp": "2026-07-24T21:34:32+00:00",
+  "params": {
+    "target_chars": 900,
+    "overlap_chars": 150,
+    "n_documents": 8,
+    "n_chunks": 25
+  },
+  "n_standards": 16,
+  "n_supported": 14,
+  "n_unsupported": 2,
+  "recall": {
+    "recall@1": 0.3571,
+    "recall@3": 0.7143,
+    "recall@5": 0.7143,
+    "recall@10": 0.8571
+  },
+  "mrr": 0.5459,
+  "misses": [
+    {
+      "standard_id": "S1.2",
+      "top_hits": [
+        "volunteer-program-guide#002",
+        "volunteer-program-guide#001",
+        "incident-reporting-procedure#000"
+      ]
+    },
+    {
+      "standard_id": "S5.2",
+      "top_hits": [
+        "fundraising-and-donor-relations#000",
+        "financial-controls-manual#002",
+        "personnel-screening-procedure#001"
+      ]
+    }
+  ]
+}

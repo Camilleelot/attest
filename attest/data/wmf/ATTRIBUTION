@@ -1,0 +1,9 @@
+# Attribution
+
+Every `.md` file in this directory is content from the Wikimedia Foundation Governance Wiki, retrieved 2026-07-24 and used under **CC BY-SA 4.0**.
+
+Author: Wikimedia Foundation. Per-file source URLs are in each file's header comment.
+
+Modification: MediaWiki heading syntax (`== x ==`) was converted to markdown (`## x`). No wording was altered, added, or removed.
+
+ShareAlike: this directory's contents remain under CC BY-SA 4.0. The rest of this repository is separately licensed — see the top-level README.

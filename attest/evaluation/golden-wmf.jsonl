@@ -1,0 +1,69 @@
+# Real Imagine Canada standard IDs -> Wikimedia Foundation policy corpus (data/wmf).
+#
+# This file IS redistributable: it contains only standard identifiers (facts, not
+# their wording) and short quotes from CC BY-SA material. Run it with:
+#   attest eval --standards data/real/standards.jsonl \
+#               --policies data/wmf --golden evaluation/golden-wmf.jsonl
+#
+# Labels are deliberately mixed granularity:
+#   - quote labels where the source document is large (bylaws, 38 chunks), so a
+#     hit means the right *passage*, not merely the right file;
+#   - document-level labels where the standard's own evidence spec asks for
+#     "a copy of the policy" or "a link to the page" — there, the document IS the
+#     answer and demanding a passage would be scoring the wrong task.
+#
+# Unsupported entries are real gaps: WMF's volunteer model is a global editing
+# community, so the Standards Program's supervised-volunteer and HR standards
+# have no counterpart here. Those measure abstention, not retrieval.
+{"standard_id": "A11", "evidence": [{"doc_id": "wikimedia-foundation-code-of-conduct"}], "note": "doc-level: evidence spec asks for a copy of the code"}
+{"standard_id": "A12", "evidence": [{"doc_id": "conflict-of-interest-policy-for-wikimedia-foundation-board-members-officers-exec"}], "note": "doc-level; WMF policy covers board/officers/key employees, not volunteers — partial against the real standard"}
+{"standard_id": "A13", "evidence": [{"doc_id": "privacy-policy"}], "note": "doc-level: spec asks for a website link"}
+{"standard_id": "A21", "evidence": [{"doc_id": "wikimedia-foundation-bylaws", "quote": "keep minutes of such meetings, maintain corporate records"}]}
+{"standard_id": "A25", "evidence": [{"doc_id": "friendly-space-policy-for-wikimedia-foundation-events"}], "expected_failure": "VOCAB", "note": "WMF calls it a friendly space policy and never uses the word harassment in the title"}
+{"standard_id": "A26", "evidence": [{"doc_id": "wikimedia-foundation-bylaws", "quote": "the term of office for a Trustee shall be three years"}]}
+{"standard_id": "A27", "evidence": [{"doc_id": "wikimedia-foundation-non-discrimination-policy"}], "note": "doc-level"}
+{"standard_id": "B8", "evidence": [{"doc_id": "wikimedia-foundation-investment-guidance"}], "note": "doc-level"}
+{"standard_id": "C1", "evidence": [{"doc_id": "donor-privacy-policy"}], "note": "doc-level"}
+{"standard_id": "C2", "evidence": [{"doc_id": "donor-privacy-policy", "quote": "We will never sell, trade, or rent your nonpublic personal information"}]}
+{"standard_id": "C3", "evidence": [{"doc_id": "donor-privacy-policy", "quote": "donors may wish to remain anonymous"}]}
+{"standard_id": "C6", "evidence": [{"doc_id": "wikimedia-foundation-fundraising-principles"}], "note": "doc-level"}
+{"standard_id": "C9", "evidence": [{"doc_id": "wikimedia-foundation-fundraising-principles"}], "expected_failure": "DISTRACT", "note": "C6 and C9 both resolve to the same document; whichever ranks second is indistinguishable to the metric"}
+{"standard_id": "C12", "evidence": [{"doc_id": "wikimedia-foundation-gift-policy"}], "note": "doc-level"}
+{"standard_id": "A15", "evidence": [{"doc_id": "wikimedia-foundation-whistleblower-policy"}], "note": "marked Not Applicable at Level 3 in the export, but the document exists and the pairing is sound — kept as a retrieval item"}
+{"standard_id": "B2", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "no audit or review engagement report in the fetched corpus"}
+{"standard_id": "D6", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "no recruitment or selection process document"}
+{"standard_id": "D10", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "no employee performance evaluation process"}
+{"standard_id": "E5", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "WMF volunteers are a global editing community; no screening process of this kind exists"}
+{"standard_id": "E6", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "no non-board volunteer orientation and training process"}
+{"standard_id": "E9", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "no volunteer evaluation process"}
+#
+# --- Expanded unsupported set (v5a) ---
+# Absence VERIFIED, not assumed. Each standard below was probed against the full
+# corpus with topic keyword sets (e.g. A5: "executive compensation", "salary of the")
+# and returned zero hits in any of the 25 documents, then reviewed by hand.
+# Keyword-clear is strong evidence of absence — a document governing executive
+# compensation would use those words — but it is not proof, and a false
+# "unsupported" label scores the tool as fabricating when it was right. Standards
+# whose probe returned ANY hit were left out rather than argued about.
+{"standard_id": "A2", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "no strategic plan document"}
+{"standard_id": "A4", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "no process for the board managing the senior staff person"}
+{"standard_id": "A5", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "no executive compensation policy"}
+{"standard_id": "A6", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "no senior staff succession plan"}
+{"standard_id": "A7", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "no risk management framework"}
+{"standard_id": "A14", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "whistleblower and event-ban policies exist but neither is an external-stakeholder complaints policy"}
+{"standard_id": "A19", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "bylaws do not address trustee compensation"}
+{"standard_id": "A22", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "no board succession process"}
+{"standard_id": "A24", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "no board self-assessment process"}
+{"standard_id": "B6", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "no statutory remittance procedure"}
+{"standard_id": "B11", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "no compensation disclosure practice"}
+{"standard_id": "B12", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "no disclosure of payments to board members"}
+{"standard_id": "C4", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "nothing on advising donors to seek independent advice"}
+{"standard_id": "C11", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "fundraising principles govern the organization, not the conduct of individual fundraisers"}
+{"standard_id": "C14", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "no cause-related marketing policy"}
+{"standard_id": "D2", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "no HR policy manual in the corpus at all"}
+{"standard_id": "D3", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "no HR policy review cycle"}
+{"standard_id": "D4", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "no compensation practices document"}
+{"standard_id": "D8", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "no new employee orientation or training process"}
+{"standard_id": "D11", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "no employee development process"}
+{"standard_id": "D12", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "no staff succession planning"}
+{"standard_id": "E4", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "no volunteer recruitment process"}

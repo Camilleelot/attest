@@ -1,0 +1,23 @@
+# Golden set. Hand-labeled (doc_id, quote) pairs — never chunk ids, so that changing
+# chunking parameters does not silently invalidate the labels.
+#
+# `unsupported: true` marks standards with no adequate evidence in the corpus. They are
+# excluded from recall/MRR and exist to measure abstention (M3) once v3 lands.
+# `expected_failure` records the failure mode predicted BEFORE running anything —
+# it is a prediction under test, not a post-hoc excuse.
+{"standard_id": "S1.1", "evidence": [{"doc_id": "board-governance-policy", "quote": "every director completes the annual disclosure form"}], "note": "register gap: standard says 'conflicts of interest', policy never uses the phrase", "expected_failure": "VOCAB"}
+{"standard_id": "S1.2", "evidence": [{"doc_id": "board-governance-policy", "quote": "each incoming director sits down with the Chair"}]}
+{"standard_id": "S1.3", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "no CEO performance assessment process exists in this corpus — a real gap the tool should surface, not paper over"}
+{"standard_id": "S2.1", "evidence": [{"doc_id": "financial-controls-manual", "quote": "The person who requests a payment is never the person who approves it"}], "note": "standard says 'segregation of duties'; policy describes it without ever naming it", "expected_failure": "VOCAB"}
+{"standard_id": "S2.2", "evidence": [{"doc_id": "financial-controls-manual", "quote": "Spending authority is tied to position, not to person"}]}
+{"standard_id": "S2.3", "evidence": [{"doc_id": "financial-controls-manual", "quote": "which reports to the Finance and Audit Committee rather than to management"}]}
+{"standard_id": "S3.1", "evidence": [{"doc_id": "personnel-screening-procedure", "quote": "No one begins work that puts them in a room with a client"}]}
+{"standard_id": "S3.2", "evidence": [{"doc_id": "employee-handbook", "quote": "When the concern is about your supervisor"}]}
+{"standard_id": "S3.3", "evidence": [{"doc_id": "employee-handbook", "quote": "Every employee sits down with their supervisor twice a year"}]}
+{"standard_id": "S4.1", "evidence": [{"doc_id": "volunteer-program-guide", "quote": "the requesting department completes a position outline"}]}
+{"standard_id": "S4.2", "evidence": [{"doc_id": "volunteer-program-guide", "quote": "Volunteer positions are tiered using the same three-tier scheme"}, {"doc_id": "personnel-screening-procedure", "quote": "Every position is assigned a tier by the People Lead"}], "expected_failure": "MULTI", "note": "full evidence spans two documents; single-passage retrieval can satisfy this only partially"}
+{"standard_id": "S5.1", "evidence": [{"doc_id": "fundraising-and-donor-relations", "quote": "wait for their agreement in writing before moving anything"}]}
+{"standard_id": "S5.2", "evidence": [{"doc_id": "fundraising-and-donor-relations", "quote": "We acknowledge within two business days"}], "expected_failure": "DISTRACT", "note": "employee-handbook has a near-identical complaints-acknowledgement passage; expect it to compete"}
+{"standard_id": "S6.1", "evidence": [{"doc_id": "privacy-and-records-policy", "quote": "Once a file passes its date it does not sit in a cupboard"}]}
+{"standard_id": "S6.2", "evidence": [{"doc_id": "privacy-and-records-policy", "quote": "we report to the Office of the Privacy Commissioner"}]}
+{"standard_id": "S7.1", "evidence": [], "unsupported": true, "expected_failure": "ABSENT", "note": "no program evaluation or outcome measurement policy in this corpus"}

@@ -1,0 +1,38 @@
+{
+  "retriever": "rerank(dense,d=20)",
+  "timestamp": "2026-07-24T21:58:42+00:00",
+  "params": {
+    "target_chars": 900,
+    "overlap_chars": 150,
+    "n_documents": 8,
+    "n_chunks": 25,
+    "candidate_depth": 20
+  },
+  "n_standards": 16,
+  "n_supported": 14,
+  "n_unsupported": 2,
+  "recall": {
+    "recall@1": 0.9286,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0
+  },
+  "mrr": 0.9643,
+  "ranks": {
+    "S1.1": 1,
+    "S1.2": 1,
+    "S2.1": 1,
+    "S2.2": 1,
+    "S2.3": 1,
+    "S3.1": 2,
+    "S3.2": 1,
+    "S3.3": 1,
+    "S4.1": 1,
+    "S4.2": 1,
+    "S5.1": 1,
+    "S5.2": 1,
+    "S6.1": 1,
+    "S6.2": 1
+  },
+  "misses": []
+}
